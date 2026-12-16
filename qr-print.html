@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>海報專用 QR Code 列印卡｜禾循紙業 HEXUN PAPER</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;600&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <style>
+    :root {
+      --paper: #f4efe6;
+      --forest: #1e3b2d;
+      --kraft: #ad683f;
+      --ink: #171b18;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem;
+      background: #e9e3d5;
+      color: var(--ink);
+      font-family: "Noto Sans TC", sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .controls {
+      width: 100%;
+      max-width: 560px;
+      background: #faf7f2;
+      border: 1px solid rgba(23,27,24,0.2);
+      padding: 1.25rem 1.5rem;
+    }
+    .controls h1 {
+      margin: 0 0 0.5rem;
+      font-family: "Noto Serif TC", serif;
+      font-size: 1.25rem;
+    }
+    .row {
+      display: flex;
+      gap: 0.6rem;
+      margin-top: 0.75rem;
+    }
+    input {
+      flex: 1;
+      padding: 0.65rem 0.8rem;
+      border: 1px solid rgba(23,27,24,0.3);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.85rem;
+      background: #fff;
+    }
+    button {
+      padding: 0.65rem 1.1rem;
+      background: var(--forest);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    button.secondary {
+      background: var(--kraft);
+    }
+    .poster-card {
+      width: 11cm;
+      background: var(--paper);
+      border: 2px solid var(--forest);
+      padding: 0.85cm;
+      text-align: center;
+      position: relative;
+      box-shadow: 0 18px 40px -24px rgba(0,0,0,0.35);
+    }
+    .poster-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--forest) 68%, var(--kraft) 68%);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      margin-bottom: 0.45cm;
+    }
+    .brand-title {
+      font-family: "Noto Serif TC", serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--forest);
+    }
+    .qr-frame {
+      display: inline-flex;
+      padding: 0.45cm;
+      background: #ffffff;
+      border: 1px solid rgba(30,59,45,0.28);
+      margin-block: 0.25cm 0.45cm;
+    }
+    .caption {
+      font-family: "Noto Serif TC", serif;
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: var(--ink);
+      margin-bottom: 0.15cm;
+    }
+    .sub {
+      font-size: 0.78rem;
+      color: #4c524a;
+      line-height: 1.5;
+    }
+    .url-display {
+      margin-top: 0.35cm;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.7rem;
+      color: var(--kraft);
+      word-break: break-all;
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .controls { display: none; }
+      .poster-card { box-shadow: none; margin: 1cm auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="controls">
+    <h1>海報「公開揭露」欄專用 QR Code 列印卡</h1>
+    <div style="font-size:0.84rem;color:#4c524a;">
+      將網站部署至 GitHub Pages 後，貼上你們的 <code>https://帳號.github.io/倉庫名/</code> 網址，按「更新」再按「列印 / 存成 PDF」，裁切後直接貼在實體海報右下角（寬度 11 cm，台下輕鬆掃描）。
+    </div>
+    <div class="row">
+      <input type="url" id="urlInput" placeholder="https://your-username.github.io/hexun-paper-esg/" />
+      <button type="button" id="genBtn">更新 QR</button>
+      <button type="button" class="secondary" onclick="window.print()">列印卡片</button>
+    </div>
+  </div>
+
+  <div class="poster-card">
+    <div class="brand">
+      <svg width="32" height="32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M32 25V17" stroke="#2D5A37" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M32 21C26 21 21 16.5 20 10C26.5 10.5 31 14.5 32 21Z" fill="#467A3C"/>
+        <path d="M32 19C38.5 18.5 44.5 13 46 5.5C38.5 6.5 33 11.5 32 19Z" fill="#2E5D34"/>
+        <path d="M14 31L32 40V58L14 49V31Z" fill="#B58458"/>
+        <path d="M50 31L32 40V58L50 49V31Z" fill="#2E5D34"/>
+      </svg>
+      <span class="brand-title">禾循紙業 HEXUN PAPER</span>
+    </div>
+
+    <div>
+      <div class="qr-frame">
+        <div id="qrcode"></div>
+      </div>
+    </div>
+
+    <div class="caption">掃描探索｜公司官網永續發展專區</div>
+    <div class="sub">
+      2026 首份編製計畫書 PDF · 碳費與 6 億脫煤 NPV 試算<br />
+      11 個月互動甘特圖 · 移工六語（中英越印泰菲）申訴原型
+    </div>
+    <div class="url-display" id="urlDisplay"></div>
+  </div>
+
+  <script>
+    window.addEventListener("DOMContentLoaded", () => {
+      const input = document.getElementById("urlInput");
+      const qrBox = document.getElementById("qrcode");
+      const urlDisplay = document.getElementById("urlDisplay");
+      const defaultUrl = window.location.href.startsWith("http")
+        ? window.location.href.replace(/qr-print\.html.*$/, "")
+        : "https://your-username.github.io/hexun-paper-esg/";
+      input.value = defaultUrl;
+
+      function renderQR(url) {
+        const clean = (url || "").trim() || defaultUrl;
+        qrBox.innerHTML = "";
+        urlDisplay.textContent = clean;
+        if (window.QRCode) {
+          new window.QRCode(qrBox, {
+            text: clean,
+            width: 220,
+            height: 220,
+            colorDark: "#162e22",
+            colorLight: "#ffffff",
+            correctLevel: window.QRCode.CorrectLevel.H
+          });
+        } else {
+          qrBox.innerHTML = `<div style="width:220px;height:220px;display:flex;align-items:center;justify-content:center;font-size:0.8rem;color:#666;">需連網載入 QR 產生器</div>`;
+        }
+      }
+
+      document.getElementById("genBtn").addEventListener("click", () => renderQR(input.value));
+      renderQR(defaultUrl);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>禾循紙業 HEXUN PAPER｜永續發展專區 · 2026 首份永續報告書編製計畫</title>
+  <meta name="description" content="禾循紙業（虛擬 2026 年新上市工業用紙與紙器業者）永續發展專區：首份 2026 年度企業永續報告書編製計畫的互動展示。" />
+  <meta name="theme-color" content="#f4efe6" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chiron+Sung+HK:wght@500;600;700&family=Courier+Prime:wght@400;700&family=Noto+Sans+TC:wght@300;400;500;700&family=Young+Serif&family=Newsreader:ital,opsz,wght@1,6..72,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body>
+  <!-- Logo symbol: kraft box + green sprout (計畫書 p.5) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="logo" viewBox="0 0 64 64">
+      <path d="M32 25V17" stroke="#2D5A37" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+      <path d="M32 21C26 21 21 16.5 20 10C26.5 10.5 31 14.5 32 21Z" fill="#467A3C"/>
+      <path d="M32 19C38.5 18.5 44.5 13 46 5.5C38.5 6.5 33 11.5 32 19Z" fill="#2E5D34"/>
+      <path d="M12 29L20 22L32 28L24 35L12 29Z" fill="#C49A6C"/>
+      <path d="M52 29L44 22L32 28L40 35L52 29Z" fill="#8C6239"/>
+      <path d="M14 31L32 40V58L14 49V31Z" fill="#B58458"/>
+      <path d="M14 31L32 40V43L14 34V31Z" fill="#9A6A42"/>
+      <path d="M50 31L32 40V58L50 49V31Z" fill="#2E5D34"/>
+      <path d="M50 31L32 40V43L50 34V31Z" fill="#1E3B2D"/>
+    </symbol>
+  </svg>
+
+    <div class="gridlines" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="progress" aria-hidden="true"><div class="progress__bar" id="progressBar"></div></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap site-header__inner">
+      <a href="#top" class="brand" aria-label="禾循紙業 回到頂端">
+        <svg class="brand__mark" aria-hidden="true"><use href="#logo"/></svg>
+        <span><span class="brand__name">禾循紙業</span><span class="brand__sub">HEXUN PAPER</span></span>
+      </a>
+      <div class="header-actions">
+        <a class="pill-link" href="./data.html">資料室</a>
+        <a class="pill-link" href="./assets/hexun-esg-plan-2026.pdf" target="_blank" rel="noopener">計畫書 PDF</a>
+        <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">
+          <span id="menuLabel">INDEX</span><span class="menu-btn__icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="menu" id="menu" aria-label="目次">
+    <ol class="menu__list">
+      <li><a href="#cycle"><span>01</span>循環<small>CIRCULAR</small></a></li>
+      <li><a href="#carbon"><span>02</span>碳費<small>CARBON FEE</small></a></li>
+      <li><a href="#decarb"><span>03</span>減碳<small>2030 PATH</small></a></li>
+      <li><a href="#action"><span>04</span>行動<small>ESG PLANS</small></a></li>
+      <li><a href="#people"><span>05</span>人權<small>GRIEVANCE</small></a></li>
+      <li><a href="#timeline"><span>06</span>時程<small>11 MONTHS</small></a></li>
+      <li><a href="#budget"><span>07</span>預算<small>BUDGET</small></a></li>
+      <li><a href="#faq"><span>Q</span>常見問題<small>FAQ</small></a></li>
+    </ol>
+    <div class="menu__foot">
+      <a href="./data.html">完整資料室（表 2–37、甘特圖、矩陣）<span>→</span></a>
+      <a href="./assets/hexun-esg-plan-2026.pdf" target="_blank" rel="noopener">編製計畫書全文 PDF（26 頁）<span>↗</span></a>
+    </div>
+  </nav>
+
+  <nav class="side-index" id="sideIndex" aria-label="章節">
+    <a href="#cycle">循環</a><a href="#carbon">碳費</a><a href="#decarb">減碳</a><a href="#action">行動</a><a href="#people">人權</a><a href="#timeline">時程</a><a href="#budget">預算</a>
+  </nav>
+
+  <main id="top">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-label="封面">
+      <div class="wrap">
+        <div class="hero__top">
+          <span class="hero__tag">虛擬企業｜課程提案示範</span>
+          <span class="label">Sustainability Portal — 2026</span>
+        </div>
+
+        <div class="hero__art" aria-hidden="true">
+          <svg viewBox="0 0 400 400">
+            <defs><path id="ringPath" d="M200,200 m-170,0 a170,170 0 1,1 340,0 a170,170 0 1,1 -340,0"/></defs>
+            <circle cx="200" cy="200" r="138" fill="#ead9c4" opacity=".55"/>
+            <circle cx="200" cy="200" r="150" fill="none" stroke="#171b18" stroke-opacity=".18" stroke-dasharray="2 6"/>
+            <g class="ring">
+              <text class="ring-text"><textPath href="#ringPath" textLength="1060" lengthAdjust="spacing">RECYCLED FIBRE 98% — PAPER RETURNS TO PAPER — HEXUN PAPER CO., LTD. — EST. 1988 YUNLIN — </textPath></text>
+            </g>
+            <g class="box-float">
+              <g transform="translate(91 92) scale(3.4)">
+                <path class="sprout-stem" d="M32 25V17" stroke="#2D5A37" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+                <path class="sprout-leaf sprout-leaf--l" d="M32 21C26 21 21 16.5 20 10C26.5 10.5 31 14.5 32 21Z" fill="#467A3C"/>
+                <path class="sprout-leaf sprout-leaf--r" d="M32 19C38.5 18.5 44.5 13 46 5.5C38.5 6.5 33 11.5 32 19Z" fill="#2E5D34"/>
+                <path d="M12 29L20 22L32 28L24 35L12 29Z" fill="#C49A6C"/>
+                <path d="M52 29L44 22L32 28L40 35L52 29Z" fill="#8C6239"/>
+                <path d="M14 31L32 40V58L14 49V31Z" fill="#B58458"/>
+                <path d="M14 31L32 40V43L14 34V31Z" fill="#9A6A42"/>
+                <path d="M50 31L32 40V58L50 49V31Z" fill="#2E5D34"/>
+                <path d="M50 31L32 40V43L50 34V31Z" fill="#1E3B2D"/>
+                <path d="M17 39.5L29 45.5M17 43.5L29 49.5M17 47.5L25 51.5" stroke="#8C6239" stroke-width=".5" stroke-linecap="round" opacity=".7"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+
+        <div class="hero__type">
+          <h1 class="hero__title">
+            <span class="t-line">紙<span class="comma">，</span></span>
+            <span class="t-line">回到紙<span class="comma">。</span></span>
+          </h1>
+          <p class="hero__sub">
+            <span>二〇二六年度</span>
+            <span>首份永續報告書　編製計畫</span>
+            <span class="hero__seal" aria-label="禾循">禾<br />循</span>
+          </p>
+        </div>
+
+        <div class="hero__foot">
+          <p class="hero__en">Paper returns<br />to paper.</p>
+          <a href="#prologue" class="scroll-cue"><span class="scroll-cue__line"></span>SCROLL</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROLOGUE ===================== -->
+    <section class="prologue" id="prologue">
+      <div class="wrap">
+        <p class="label reveal">Prologue — 序</p>
+        <p class="statement reveal" style="margin-top:20px">
+          2026 年 5 月，禾循紙業上市。<br />
+          第一份永續報告書，依規定須在 <s>2027/8/31</s> 前申報——<br />
+          我們把它提前到 <span class="mark mark--kraft">8/20</span>，<br />
+          留下 <span class="mark">11 天</span>的緩衝。
+        </p>
+
+        <div class="why reveal">
+          <p class="why__q">為什麼是一家「虛擬」公司？</p>
+          <p>臺灣主要上市造紙公司都已編製報告書十年以上，不符合「首次編製」的情境。因此我們設定一家 2026 年新上市、擁有實體造紙產線的中型工紙業者；碳排強度、能源結構與治理設計，皆依正隆、永豐餘、榮成的公開實績校準（華紙為原生漿製程對照組）。</p>
+        </div>
+
+        <dl class="profile reveal">
+          <div><dt>成立</dt><dd>1988 年｜總部雲林</dd></div>
+          <div><dt>上市／資本額</dt><dd>2026/05｜22 億元（IFRS 第三階段）</dd></div>
+          <div><dt>年營收</dt><dd>35 億元（紙箱 60%｜工紙外售 40%）</dd></div>
+          <div><dt>員工</dt><dd>560 人，含外籍移工 85 人（15.2%）</dd></div>
+          <div><dt>2025 碳排</dt><dd>範疇一＋二約 11.8 萬噸 CO₂e（造紙廠 11.2 萬噸，占 95%）</dd></div>
+          <div><dt>據點</dt><dd>雲林造紙廠｜桃園、臺南紙器廠</dd></div>
+        </dl>
+
+        <div class="figures">
+          <div class="figure reveal" style="--d:0s">
+            <div class="figure__num"><span data-count="98">98</span><span class="figure__unit">%</span></div>
+            <div class="figure__label">回收紙原料占比</div>
+            <div class="figure__note">原生木漿 2% 採 FSC 認證</div>
+          </div>
+          <div class="figure reveal" style="--d:.08s">
+            <div class="figure__num"><span data-count="15.2" data-dec="1">15.2</span><span class="figure__unit">萬噸</span></div>
+            <div class="figure__label">工業用紙年產能</div>
+            <div class="figure__note">自用 6.5｜外售 8.7 萬噸</div>
+          </div>
+          <div class="figure reveal" style="--d:.16s">
+            <div class="figure__num"><span data-count="1.2" data-dec="1">1.2</span><span class="figure__unit">億 m²</span></div>
+            <div class="figure__label">紙箱與緩衝材年產能</div>
+            <div class="figure__note">供應電子、食品、電商</div>
+          </div>
+          <div class="figure reveal" style="--d:.24s">
+            <div class="figure__num"><span data-count="0.74" data-dec="2">0.74</span><span class="figure__unit">噸</span></div>
+            <div class="figure__label">每噸紙碳排強度</div>
+            <div class="figure__note">CO₂e／噸紙（2025）</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__inner">
+        <span>Paper returns to paper <i>—</i> <b>紙，回到紙</b> <i>—</i> Recycled fibre 98% <i>—</i> <b>循環・減碳・人權</b> <i>—</i></span>
+        <span>Paper returns to paper <i>—</i> <b>紙，回到紙</b> <i>—</i> Recycled fibre 98% <i>—</i> <b>循環・減碳・人權</b> <i>—</i></span>
+      </div>
+    </div>
+
+    <!-- ===================== 01 CYCLE ===================== -->
+    <section class="chapter" id="cycle" data-chapter>
+      <div class="wrap">
+        <header class="ch-head">
+          <span class="ch-kanji" aria-hidden="true">循環</span>
+          <p class="ch-num reveal"><b>01</b><span>Circular Fibre</span></p>
+          <h2 class="ch-title reveal-mask">一個紙箱的<br /><span class="mark">七段旅程</span></h2>
+          <p class="ch-lead reveal">從回收紙出發，經過碎漿、抄紙、製成紙箱，最後再回到回收紙。其中「抄紙」這一段，就占了全公司碳排的 95%。點開每一段，看它要管理什麼。</p>
+        </header>
+      </div>
+
+      <div class="hs" id="cycleHs">
+        <div class="hs__sticky">
+          <div class="hs__meta wrap">
+            <span class="hs__count"><b id="cycleIdx">01</b> / 07</span>
+            <span class="hs__bar" aria-hidden="true"><i id="cycleBar"></i></span>
+            <span>SWIPE →</span>
+          </div>
+          <div class="hs__track" id="cycleTrack" data-allow-x></div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="opps">
+          <div class="opp reveal"><span class="opp__n">i.</span><h4>以紙代塑緩衝材</h4><p>取代 EPE 泡棉與氣泡布，回應網購包裝回收紙混合率 ≥ 90% 的要求。</p></div>
+          <div class="opp reveal" style="--d:.08s"><span class="opp__n">ii.</span><h4>ISO 14067 低碳紙箱</h4><p>主要紙箱完成產品碳足跡，對應電子業品牌客戶的範疇三採購門檻。</p></div>
+          <div class="opp reveal" style="--d:.16s"><span class="opp__n">iii.</span><h4>無 PFAS 食品包材</h4><p>提前符合歐盟 PPWR 第 5(5) 條，建立化學物質符合性聲明流程。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 02 CARBON FEE ===================== -->
+    <section class="chapter chapter--dark torn on-dark" id="carbon" data-chapter data-dark>
+      <div class="wrap">
+        <header class="ch-head">
+          <span class="ch-kanji" aria-hidden="true">碳費</span>
+          <p class="ch-num reveal"><b>02</b><span>Carbon Fee · 表 7</span></p>
+          <h2 class="ch-title reveal-mask">高碳洩漏，<br /><span class="mark">不是自動打折</span>。</h2>
+          <p class="ch-lead reveal">雲林造紙廠年排放 11.2 萬噸，是碳費徵收對象。能不能逐年達成指定減量目標，會讓每年的碳費相差 10 倍以上。切換四種情境看看。</p>
+        </header>
+
+        <div class="seg reveal" id="feeSeg" role="tablist" aria-label="碳費情境"></div>
+
+        <div class="fee">
+          <div class="reveal" aria-live="polite">
+            <div class="fee__big"><span class="fee__num" id="feeNum">224</span><span class="fee__unit">萬元／年</span></div>
+            <p class="fee__name" id="feeName"></p>
+            <p class="fee__formula" id="feeFormula"></p>
+            <p class="fee__note" id="feeNote"></p>
+            <div class="fee__delta" id="feeDelta"></div>
+          </div>
+          <div class="bars reveal" id="feeBars">
+            <p class="bars__title">四情境年度碳費（萬元／年）</p>
+          </div>
+        </div>
+        <p class="insight reveal" style="margin-top:40px">結論：達標與否，碳費從 <strong>224 萬</strong>到 <strong>2,610 萬</strong>，一年相差 <strong>2,386 萬</strong>。所以碳費管理的重點不是「申請優惠」，而是減量路徑與脫煤投資。紙器兩廠排放各自未達 2.5 萬噸，非徵收對象。</p>
+      </div>
+    </section>
+
+    <!-- ===================== 03 DECARB + NPV ===================== -->
+    <section class="chapter" id="decarb" data-chapter>
+      <div class="wrap">
+        <header class="ch-head">
+          <span class="ch-kanji" aria-hidden="true">減碳</span>
+          <p class="ch-num reveal"><b>03</b><span>2030 Pathway · E1／E2</span></p>
+          <h2 class="ch-title reveal-mask">2030 年，造紙廠<br />降到 <span class="mark">9.1 萬噸</span>。</h2>
+          <p class="ch-lead reveal">目標是較 2018–22 平均減 23%。2025 年造紙廠排放 11.2 萬噸，還要再減 2.1 萬噸。我們規劃五項措施合計 2.4 萬噸，多出的 0.3 萬噸當作緩衝。</p>
+        </header>
+
+        <div class="bridge reveal" id="bridge">
+          <div class="bridge__scale"><span>0</span><span>2.4 萬噸</span></div>
+          <div class="bridge__strip" role="img" aria-label="減量拆解：生質燃料 1.0、節能 0.5、沼氣 0.4、光電 0.2、SRF 生質 0.3 萬噸；需減 2.1 萬噸">
+            <div class="bridge__seg" style="width:41.667%;--d:0s">1.0</div>
+            <div class="bridge__seg" style="width:20.833%;--d:.12s">0.5</div>
+            <div class="bridge__seg" style="width:16.667%;--d:.24s">0.4</div>
+            <div class="bridge__seg" style="width:8.333%;--d:.36s">0.2</div>
+            <div class="bridge__seg bridge__seg--buffer" style="width:12.5%;--d:.48s">0.3</div>
+            <div class="bridge__mark"><span>需減 2.1 ←</span><em>→ 緩衝</em></div>
+          </div>
+          <div class="bridge__legend">
+            <div class="bl"><i style="background:var(--forest-deep)"></i><b>外購生質燃料混燒</b><span>−1.0</span><small>取代約 8% 能源投入</small></div>
+            <div class="bl"><i style="background:var(--forest)"></i><b>製程節能（ISO 50001）</b><span>−0.5</span><small>蒸汽系統與乾燥部熱回收</small></div>
+            <div class="bl"><i style="background:var(--forest-2)"></i><b>沼氣發電 1,000 kW</b><span>−0.4</span><small>廢水厭氧系統沼氣併聯</small></div>
+            <div class="bl"><i style="background:var(--leaf)"></i><b>屋頂光電 3 MW</b><span>−0.2</span><small>2028 併聯，可採屋頂租賃</small></div>
+            <div class="bl"><i style="background:var(--kraft)"></i><b>散漿排渣 SRF（僅生質部分）</b><span>−0.3</span><small>廢塑膠屬化石碳，不計入減碳量</small></div>
+            <div class="bl bl--total"><i></i><b>合計規劃減量</b><span>−2.4</span><small>前四項 2.1 萬噸＝目標缺口；SRF 0.3 萬噸作為緩衝</small></div>
+          </div>
+          <p class="note" style="margin-top:16px">註：基準 2018–2022 平均約 11.8 萬噸 × 77% ＝ 9.1 萬噸；23% 為本案技術標竿模擬減量率，實際指定目標依主管機關核定。單位：萬噸 CO₂e。</p>
+        </div>
+
+        <div class="sub-head reveal">
+          <p class="label">Investment · 表 24–25</p>
+          <h3>6 億元的減碳投資，划算嗎？</h3>
+          <p>減碳投資約 4–8 億元（光電採租賃；全自建約 5–9.5 億）。以 6 億、10 年、折現率 5% 示範：每年淨現金流要達 7,770 萬元才會損益兩平。拖動滑桿試試。</p>
+        </div>
+
+        <div class="calc reveal">
+          <div class="calc__controls">
+            <div class="presets" role="group" aria-label="情境">
+              <button type="button" class="preset" data-inv="6" data-cf="6000" data-rate="5">保守<small>6,000 萬</small></button>
+              <button type="button" class="preset is-active" data-inv="6" data-cf="8000" data-rate="5">基準<small>8,000 萬</small></button>
+              <button type="button" class="preset" data-inv="6" data-cf="10000" data-rate="5">樂觀<small>1 億</small></button>
+            </div>
+            <div class="slider">
+              <div class="slider__head"><label for="invRange">減碳資本支出（I）</label><output id="invVal">6.0 億元</output></div>
+              <input type="range" id="invRange" min="4" max="9.5" step="0.5" value="6" />
+              <small>沼氣 1–2 億＋CFB 鍋爐混燒改造 3–6 億（光電租賃）</small>
+            </div>
+            <div class="slider">
+              <div class="slider__head"><label for="cfRange">年度淨現金流（CF）</label><output id="cfVal">8,000 萬元</output></div>
+              <input type="range" id="cfRange" min="4500" max="12000" step="250" value="8000" />
+              <small>能源、碳費與廢棄物處理節省，扣除新增燃料與維運；政策碳費差額 2,386 萬不得全額重複計入。</small>
+            </div>
+            <div class="slider">
+              <div class="slider__head"><label for="rateRange">折現率（r，評估 10 年）</label><output id="rateVal">5.0%</output></div>
+              <input type="range" id="rateRange" min="3" max="8" step="0.5" value="5" />
+            </div>
+          </div>
+          <div class="calc__out" aria-live="polite">
+            <p class="label">10 年淨現值 NPV</p>
+            <p class="calc__npv is-pos" id="npvOut">+0.18<small>億元</small></p>
+            <dl class="kv">
+              <div><dt>簡單回收期</dt><dd id="paybackOut">7.5 年</dd></div>
+              <div><dt>損益兩平現金流</dt><dd id="breakevenOut">7,770 萬</dd></div>
+            </dl>
+            <p class="verdict" id="verdictOut"></p>
+            <p class="note">依《自主減量計畫管理辦法》第 17 條，政府補助產生之減量效益須分開計算。本模型為敏感度示範，正式投資前應納入分年投入、停機損失與設備商報價。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 04 ACTION ===================== -->
+    <section class="chapter chapter--tint torn" id="action" data-chapter>
+      <div class="wrap">
+        <header class="ch-head">
+          <span class="ch-kanji" aria-hidden="true">行動</span>
+          <p class="ch-num reveal"><b>04</b><span>E · S · G Action Plans</span></p>
+          <h2 class="ch-title reveal-mask"><span class="mark">十二項行動</span>，<br />三個時間尺度。</h2>
+          <p class="ch-lead reveal">短期 2027–28、中期 2029–30、長期 2031–50。每一項都對應一條法規或客戶要求，並參照同業實績校準。點開看法源與三階段里程碑。</p>
+        </header>
+
+        <div class="reveal">
+          <div class="tabs" role="tablist" aria-label="ESG 面向">
+            <button type="button" class="tab is-active" role="tab" aria-selected="true" data-pillar="E">E 環境</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-pillar="S">S 社會</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-pillar="G">G 治理</button>
+          </div>
+          <div class="plans" id="plans"></div>
+        </div>
+
+        <div class="shift">
+          <div class="shift__row reveal"><span class="shift__name">造紙廠範疇一＋二</span><div class="shift__vals"><span class="shift__from">−5<small>%</small></span><span class="shift__arrow"></span><span class="shift__to">−23<small>%</small></span></div></div>
+          <div class="shift__row reveal" style="--d:.06s"><span class="shift__name">替代能源比例</span><div class="shift__vals"><span class="shift__from">2<small>%</small></span><span class="shift__arrow"></span><span class="shift__to">15<small>%</small></span></div></div>
+          <div class="shift__row reveal" style="--d:.12s"><span class="shift__name">單位用水（m³／噸）</span><div class="shift__vals"><span class="shift__from">10.2</span><span class="shift__arrow"></span><span class="shift__to">8.5</span></div></div>
+          <div class="shift__row reveal" style="--d:.18s"><span class="shift__name">廢棄物資源化</span><div class="shift__vals"><span class="shift__from">90<small>%</small></span><span class="shift__arrow"></span><span class="shift__to">99<small>%</small></span></div></div>
+          <div class="shift__row reveal" style="--d:.24s"><span class="shift__name">失能傷害頻率 FR</span><div class="shift__vals"><span class="shift__from">2.4</span><span class="shift__arrow"></span><span class="shift__to">1.2</span></div></div>
+        </div>
+        <p class="note reveal" style="margin-top:16px">2025 現況 → 2030 目標。皆為虛擬企業規劃目標值（非已達成績效）。完整表 22–23 與同業校準頁碼見 <a href="./data.html#kpi" style="text-decoration:underline;text-underline-offset:3px">資料室</a>。</p>
+      </div>
+    </section>
+
+    <!-- ===================== 05 PEOPLE ===================== -->
+    <section class="chapter" id="people" data-chapter>
+      <div class="wrap">
+        <header class="ch-head">
+          <span class="ch-kanji" aria-hidden="true">人權</span>
+          <p class="ch-num reveal"><b>05</b><span>Human Rights · S2</span></p>
+          <h2 class="ch-title reveal-mask">85 位移工，<br /><span class="mark mark--kraft">六種語言</span>。</h2>
+          <p class="ch-lead reveal">外籍移工占員工 15.2%。電子業品牌客戶依 RBA 行為準則稽核（客戶要求，非法定義務），我們把四項機制寫進行動方案，並用母語開放匿名申訴。</p>
+        </header>
+
+        <div class="rba">
+          <div class="reveal"><b>0</b><span>2030 新聘移工<br />零招募費用 100%</span></div>
+          <div class="reveal" style="--d:.06s"><b>60<small style="font-size:.4em">hr</small></b><span>單週工時上限<br />考勤系統預警</span></div>
+          <div class="reveal" style="--d:.12s"><b>4</b><span>越・印・泰・菲<br />多語標示與申訴</span></div>
+          <div class="reveal" style="--d:.18s"><b>每季</b><span>每季會同移工代表<br />巡檢宿舍消防</span></div>
+        </div>
+
+        <div class="reveal">
+          <div class="langs" id="langs" role="tablist" aria-label="申訴表單語言"></div>
+          <div class="gform">
+            <span class="gform__badge" id="gBadge"></span>
+            <h3 id="gTitle"></h3>
+            <p class="gform__sub" id="gSubtitle"></p>
+            <form id="gForm" class="fields">
+              <div class="field"><label for="gCategory" id="gCatLabel"></label><select id="gCategory" class="control"></select></div>
+              <div class="field"><label for="gPlant" id="gPlantLabel"></label><select id="gPlant" class="control"></select></div>
+              <div class="field field--full"><label for="gDetail" id="gDetailLabel"></label><textarea id="gDetail" class="control" rows="3"></textarea></div>
+              <div class="field"><label for="gContact" id="gContactLabel"></label><input type="text" id="gContact" class="control" autocomplete="off" /></div>
+              <div class="field" style="align-content:end"><button type="submit" class="btn btn--solid" id="gSubmit"></button></div>
+            </form>
+            <div class="receipt" id="gReceipt" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 06 TIMELINE ===================== -->
+    <section class="chapter chapter--tint torn" id="timeline" data-chapter>
+      <div class="wrap">
+        <header class="ch-head">
+          <span class="ch-kanji" aria-hidden="true">時程</span>
+          <p class="ch-num reveal"><b>06</b><span>Roadmap · 2026/12 – 2027/10</span></p>
+          <h2 class="ch-title reveal-mask">十一個月，<br /><span class="mark">三個關鍵日期</span>。</h2>
+          <p class="ch-lead reveal">首年採「加速版」：財報、ESG 數位平台與報告書三份文件的數字必須一致，所以溫室氣體查驗提前到 6/15 定版，而不是等到法定的 10/31。</p>
+        </header>
+
+        <div class="keydates">
+          <div class="keydate reveal"><b>3/31</b><span>初版凍結<br />對齊財報</span></div>
+          <div class="keydate reveal" style="--d:.08s"><b>6/15</b><span>ISO 14064-3<br />查驗定版</span></div>
+          <div class="keydate keydate--final reveal" style="--d:.16s"><b>8/20</b><span>董事會通過<br />提前申報</span></div>
+        </div>
+
+        <div class="tl-wrap" id="tl">
+        <span class="tl__fill" id="tlFill" aria-hidden="true"></span>
+        <ol class="tl">
+          <li class="reveal"><span class="tl__date">2026/12</span><div><p class="tl__title">啟動：董事會通過、設永續發展委員會</p><p class="tl__text">比價簽約顧問與保證機構，鎖定 4–7 月旺季檔期；保證機構不得同時擔任編製顧問。</p></div></li>
+          <li class="reveal is-legal"><span class="tl__date">2027/01/31</span><div><p class="tl__title">高碳洩漏認定申請<span class="tl__tag">法定</span></p><p class="tl__text">每年 1/31 前申請，才能維持 0.2 的排放量調整係數。</p></div></li>
+          <li class="reveal"><span class="tl__date">2027/02 下旬</span><div><p class="tl__title">重大主題核定</p><p class="tl__text">回收 ≥ 300 份問卷（含移工母語版），避開 2/4–10 春節，2/22–26 委員會核定矩陣。</p></div></li>
+          <li class="reveal is-key"><span class="tl__date">2027/03/31</span><div><p class="tl__title">首年資料初版凍結</p><p class="tl__text">財報約 3 月經董事會通過，初版數據同步凍結，供 4/30 盤查登錄與年報共用。</p></div></li>
+          <li class="reveal is-legal"><span class="tl__date">2027/04/30</span><div><p class="tl__title">盤查登錄、自主減量執行報告<span class="tl__tag">法定</span></p></div></li>
+          <li class="reveal is-legal"><span class="tl__date">2027/05 月底</span><div><p class="tl__title">繳納碳費；申請耗水費優惠費率<span class="tl__tag">法定</span></p></div></li>
+          <li class="reveal is-key"><span class="tl__date">2027/06/15</span><div><p class="tl__title">ISO 14064-3 溫室氣體查驗定版</p><p class="tl__text">加速版的關鍵設計：避免報告書發行時溫室氣體數據仍在確信中，造成數字落差。</p></div></li>
+          <li class="reveal is-legal"><span class="tl__date">2027/06/30</span><div><p class="tl__title">證交所 ESG 數位平台申報<span class="tl__tag">法定</span></p><p class="tl__text">採用 6/15 查驗定版後的數據。</p></div></li>
+          <li class="reveal"><span class="tl__date">2027/07 月底</span><div><p class="tl__title">AA1000AS v3 Type 1 保證聲明書</p></div></li>
+          <li class="reveal is-key"><span class="tl__date">2027/08/20</span><div><p class="tl__title">董事會通過，申報並發行</p><p class="tl__text">上傳官網並申報公開資訊觀測站，較法定 8/31 保留 11 天緩衝。</p></div></li>
+          <li class="reveal"><span class="tl__date">2027/10</span><div><p class="tl__title">英文版發行</p><p class="tl__text">依證交所問答集第 9 題，列為 ESG 評鑑得分項目。</p></div></li>
+        </ol>
+        </div>
+        <p class="reveal" style="margin-top:24px"><a class="btn" href="./data.html#gantt">看完整 17 列甘特圖 <span class="btn__arrow">→</span></a></p>
+      </div>
+    </section>
+
+    <!-- ===================== 07 BUDGET ===================== -->
+    <section class="chapter" id="budget" data-chapter>
+      <div class="wrap">
+        <header class="ch-head">
+          <span class="ch-kanji" aria-hidden="true">預算</span>
+          <p class="ch-num reveal"><b>07</b><span>Budget · 表 34–37</span></p>
+          <h2 class="ch-title reveal-mask">做一本報告書，<br />要花<span class="mark mark--kraft">多少錢</span>？</h2>
+          <p class="ch-lead reveal">外部預算落在 165–260 萬元的合理區間。除了付給外部的費用，也把內部投入的 5,000 個工時換算成本，才是完整的經濟成本。</p>
+        </header>
+
+        <div class="budget-grid">
+          <div class="budget-hero reveal">
+            <p class="label">外部基準預算（未稅）</p>
+            <p class="budget-hero__num"><span data-count="215">215</span><small>萬元</small></p>
+            <p class="budget-eq">含稅 <b>225.75 萬</b>｜＋ 內部 5,000 工時 <b>300 萬</b> ＝ 整體經濟成本 <span class="eq-total">515 萬</span></p>
+          </div>
+          <div class="reveal">
+            <div class="stack" id="stack" role="img" aria-label="外部預算組成">
+              <i style="width:46.5%;background:var(--forest-deep);--d:0s"></i>
+              <i style="width:18.6%;background:var(--forest-2);--d:.1s"></i>
+              <i style="width:11.6%;background:var(--sage);--d:.2s"></i>
+              <i style="width:9.3%;background:var(--kraft);--d:.3s"></i>
+              <i style="width:14%;background:var(--kraft-2);--d:.4s"></i>
+            </div>
+            <div class="legend">
+              <div><i style="background:var(--forest-deep)"></i><span>編製顧問（500 hr × 2,000 元）</span><b>100 萬</b></div>
+              <div><i style="background:var(--forest-2)"></i><span>報告書 AA1000AS Type 1 保證</span><b>40 萬</b></div>
+              <div><i style="background:var(--sage)"></i><span>紙器兩廠溫室氣體查驗</span><b>25 萬</b></div>
+              <div><i style="background:var(--kraft)"></i><span>美編設計與圖表排版</span><b>20 萬</b></div>
+              <div><i style="background:var(--kraft-2)"></i><span>英文翻譯及校稿</span><b>30 萬</b></div>
+              <div class="legend__total"><i></i><span>合計（未稅）</span><b>215 萬</b></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="phases">
+          <div class="phase reveal"><p class="phase__pct">30%<small>簽約啟動｜30 萬</small></p><h4>第一階段　診斷與重大性</h4><p>① 同業揭露差距分析 ② 雙重重大性矩陣報告 ③ 永續委員會組織規程草案</p></div>
+          <div class="phase reveal" style="--d:.08s"><p class="phase__pct">40%<small>初稿確認｜40 萬</small></p><h4>第二階段　盤查與架構</h4><p>④ 數據蒐集模板與計算手冊 ⑤ 報告書架構與撰寫指引 ⑥ 碳費情境與 IFRS S2 路徑建議</p></div>
+          <div class="phase reveal" style="--d:.16s"><p class="phase__pct">30%<small>交付確認｜30 萬</small></p><h4>第三階段　撰寫、查證與申報</h4><p>⑦ 中英文報告書完稿 ⑧ 保證預查核缺失清單 ⑨ 觀測站與 ESG 平台申報檢核表</p></div>
+        </div>
+        <p class="note reveal" style="margin-top:16px">獨立性：第三方查驗與保證由公司直接與獨立機構簽約，顧問不得兼任，也不得承諾查驗結論。本預算不含減碳設備與 ISO 系統認證費。</p>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="chapter chapter--tint torn" id="faq">
+      <div class="wrap">
+        <header class="ch-head">
+          <p class="ch-num reveal"><b>Q</b><span>Questions</span></p>
+          <h2 class="ch-title reveal-mask">常見問題</h2>
+        </header>
+        <div class="faq reveal">
+          <details>
+            <summary><span>01</span><span>查證、保證、確信，有什麼不同？</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq__a">
+              <p><strong>查證</strong>：溫室氣體盤查由環境部許可的查驗機構依 ISO 14064-3 執行，造紙廠屬法定義務；我們規劃 6/15 前取得查驗聲明書。</p>
+              <p><strong>保證</strong>：整本報告書由 AccountAbility 授權的保證提供者依 AA1000AS v3 執行，屬自願性質；首年 Type 1 中度保證，2028 年提升至 Type 2。</p>
+              <p><strong>確信</strong>：由會計師依確信準則 3000 號（永續指標）或 3410 號（溫室氣體）執行，屬金管會路徑；依 IFRS 第三階段辦理範疇一、二確信。</p>
+            </div>
+          </details>
+          <details>
+            <summary><span>02</span><span>為什麼不像華紙一樣談木質素和黑液？</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq__a"><p>黑液（含木質素）是原生木漿化學製程的副產物，華紙等原生漿廠能把它回收當作生質能源。禾循 98% 原料是回收紙，製程不產生黑液，所以不能把這類生質能算進減碳路徑。華紙在本計畫只作為製程對照組。</p></div>
+          </details>
+          <details>
+            <summary><span>03</span><span>SRF 是回收再利用，為什麼不能全部算減碳？</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq__a"><p>SRF 由散漿排渣製成，約占回收紙 9%，裡面混有廢塑膠。廢塑膠屬於化石碳，燃燒產生的排放不能當成減碳；只有生質部分可以計入。所以我們把 SRF 的 0.3 萬噸放在緩衝區，即使生質比例不如預期也不影響達標。這也是漂綠檢核的一環。</p></div>
+          </details>
+          <details>
+            <summary><span>04</span><span>首份報告就要用 GRI 102、103 嗎？</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq__a"><p>是。GRI 102（氣候變遷）與 GRI 103（能源）自 2027/1/1 生效，而首份報告書在 2027 年發布，因此一開始就必須採用：分列造紙廠與全公司目標、另列生質排放、範疇二雙基礎，以及首年先估算範疇三類別 1、4、5（2029 年補齊）。</p></div>
+          </details>
+          <details>
+            <summary><span>05</span><span>網站上的數字都是真的嗎？</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq__a"><p>禾循紙業是課程設定的虛擬企業。所有財務、碳排、投資與報價都是依同業公開資料校準的規劃估算，不是已達成的績效；尚未取得的認證也一律標示為「規劃」。引用同業數據時，皆註明公司、頁碼與口徑差異（見資料室表 4、表 22）。</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ARCHIVE ===================== -->
+    <section class="chapter" style="padding-top:clamp(72px,10vw,130px)">
+      <div class="wrap">
+        <p class="label reveal" style="margin-bottom:18px">Archive — 公開揭露（計畫書 5.1）</p>
+        <div class="archive">
+          <a href="./data.html" class="reveal">
+            <span class="label">Data Room</span>
+            <span class="archive__title">完整資料室 <span>→</span></span>
+            <span class="archive__desc">同業校準、揭露準則、雙重重大性矩陣、12 項方案全文、KPI 總表、17 列甘特圖、證書規劃與內控清單。</span>
+          </a>
+          <a href="./assets/hexun-esg-plan-2026.pdf" target="_blank" rel="noopener" class="reveal" style="--d:.08s">
+            <span class="label">PDF · 26 pages</span>
+            <span class="archive__title">編製計畫書 <span>↗</span></span>
+            <span class="archive__desc">2026 年度企業永續報告書編製計畫書全文。</span>
+          </a>
+          <a href="./data.html#disclosure" class="reveal" style="--d:.16s">
+            <span class="label">5.1 – 5.3</span>
+            <span class="archive__title">揭露管道 <span>→</span></span>
+            <span class="archive__desc">官網專區、公開資訊觀測站、證交所 ESG 數位平台與證書路線。</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <svg width="40" height="40" aria-hidden="true"><use href="#logo"/></svg>
+            <div><div class="footer__name">禾循紙業股份有限公司</div><div class="label" style="color:var(--kraft-2)">HEXUN PAPER CO., LTD.</div></div>
+          </div>
+          <p>本網站為《569008 企業永續報告書編製實務》期末分組報告（第六組：造紙業）之虛擬上市公司「永續發展專區」原型。所有財務、碳排、投資與報價均為同業校準之規劃估算（非已達成績效），應於正式專案啟動時逐項確認。</p>
+        </div>
+        <div>
+          <h4>GROUP 06 · 造紙業</h4>
+          <p style="margin-top:0">569008 企業永續報告書編製實務<br />期末分組報告　第六組（造紙業）<br />2026/12/18</p>
+        </div>
+        <div>
+          <h4>LINKS</h4>
+          <div class="footer__links">
+            <a href="./data.html">資料室<span>→</span></a>
+            <a href="./assets/hexun-esg-plan-2026.pdf" target="_blank" rel="noopener">計畫書 PDF<span>↗</span></a>
+            <a href="./qr-print.html">海報 QR Code 列印卡<span>→</span></a>
+          </div>
+        </div>
+      </div>
+      <p class="footer__big" aria-hidden="true">紙，回到紙。</p>
+      <div class="footer__bottom">
+        <span>569008 企業永續報告書編製實務｜期末提案 2026/12/18</span>
+        <span>虛擬企業教學展示｜遵循漂綠檢核原則</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- detail sheet -->
+  <div class="sheet" id="sheet" aria-hidden="true">
+    <div class="sheet__backdrop" data-close></div>
+    <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" tabindex="-1">
+      <div class="sheet__grip" aria-hidden="true"></div>
+      <button type="button" class="sheet__close" data-close aria-label="關閉"></button>
+      <p class="sheet__eyebrow" id="sheetEyebrow"></p>
+      <h3 class="sheet__title" id="sheetTitle"></h3>
+      <div class="sheet__body" id="sheetBody"></div>
+    </div>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
