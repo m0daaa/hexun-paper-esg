@@ -104,6 +104,7 @@ h1, h2, h3, h4 { margin: 0; font-weight: 600; }
   box-decoration-break: clone;
 }
 .mark--kraft { background: var(--kraft); color: var(--paper-hi); }
+.statement .mark { white-space: nowrap; }
 .chapter--dark .mark { background: var(--paper); color: var(--forest-deep); }
 .chapter--dark .mark--kraft { background: var(--kraft-2); color: var(--forest-deep); }
 em.hl { font-style: normal; background: linear-gradient(transparent 62%, var(--kraft-soft) 62%); padding-inline: 0.08em; }
